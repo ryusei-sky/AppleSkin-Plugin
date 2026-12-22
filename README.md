@@ -9,19 +9,19 @@
 	</thead>
 </table>
 
-A plugin that syncs saturation and exhaustion between Paper servers and clients using [AppleSkin](https://github.com/squeek502/AppleSkin)!!
+A plugin that syncs saturation and exhaustion between Paper servers and clients using AppleSkin!!
 
 ## Supported Environments
 
-- Minecraft 1.21.11 – 26.3 (Versions below 1.21.11 are not supported, but I might add support if requested!)
+- Minecraft 1.21.11 – 26.x (Versions below 1.21.11 are not supported, but I might add support if requested!)
 - Java 21+
 - Paper
 
 ## Why did I make this?
 
-I wanted to add an AppleSkin server-side implementation to my own server, so I started looking for a good plugin
+I wanted to add an AppleSkin synchronization plugin to my own server, so I started looking around for a good one
 
-However, the existing AppleSkin server implementations I found were using outdated channel IDs, so they didn't work properly with modern versions of AppleSkin
+However, the AppleSkin synchronization plugins available were using outdated implementations, so they didn't work properly with the latest versions of AppleSkin
 
 On top of that, there weren't many AppleSkin-related plugins out there, so I thought, "Hey, maybe I can make a popular plugin out of this!" and decided to make my own
 
@@ -31,11 +31,10 @@ On top of that, there weren't many AppleSkin-related plugins out there, so I tho
 - Synchronizes exhaustion
 - Synchronizes natural regeneration status (gamerule)
 
-Synchronization follows AppleSkin's official communication protocol
-
 ## Download
 
-Download the latest version from [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases)
+- [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases)
+- [Modrinth](https://modrinth.com/plugin/appleskin-plugin)
 
 ## Build
 
