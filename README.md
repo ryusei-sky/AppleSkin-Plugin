@@ -1,4 +1,4 @@
-# appleskin-plugin
+# AppleSkin Plugin
 
 <table>
 	<thead>
