@@ -1,4 +1,4 @@
-# appleskin-plugin
+# AppleSkin Plugin
 
 <table>
 	<thead>
@@ -9,7 +9,7 @@
 	</thead>
 </table>
 
-Paperサーバーで [AppleSkin](https://github.com/squeek502/AppleSkin) の隠し満腹度や疲労度をクライアントと同期するプラグインです！！
+PaperサーバーでAppleSkinの隠し満腹度や疲労度をクライアントと同期するプラグインです！！
 
 ## 対応環境
 
@@ -19,8 +19,8 @@ Paperサーバーで [AppleSkin](https://github.com/squeek502/AppleSkin) の隠�
 
 ## なんで作った
 
-自鯖でAppleSkinのサーバー実装を入れようと思って、なんかいいプラグインないかなーって探してたんですけど、
-配布されてたAppleSkinのサーバー実装は古いチャンネルIDを使ってて、今のAppleSkinだとうまく動かなかったんですよね
+自鯖でAppleSkinのサーバー同期プラグインを入れようと思って、なんかいいプラグインないかなーって探してたんですけど、
+配布されてるAppleSkinの同期プラグインは古い実装してて、今のAppleSkinだとうまく動かなかったんですよね
 
 しかも、ネットに転がってるAppleSkin系のプラグインがめっちゃ少なかったので、人気プラグイン作れるかも！と思って作りました
 
@@ -30,11 +30,10 @@ Paperサーバーで [AppleSkin](https://github.com/squeek502/AppleSkin) の隠�
 - 疲労度の同期
 - 自然回復の有効・無効状態の同期（ゲームルール）
 
-AppleSkin公式の通信仕様に合わせて同期しています
-
 ## ダウンロード
 
-最新版は [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases) からダウンロードできます
+- [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases)
+- [Modrinth](https://modrinth.com/plugin/appleskin-plugin)
 
 ## Build
 
