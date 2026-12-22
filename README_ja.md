@@ -35,7 +35,7 @@ PaperサーバーでAppleSkinの隠し満腹度や疲労度をクライアント
 - [GitHub Releases](https://github.com/ryusei-sky/appleskin-plugin/releases)
 - [Modrinth](https://modrinth.com/plugin/appleskin-plugin)
 
-## Build
+## ビルド
 
 ```bash
 git clone https://github.com/ryusei-sky/appleskin-plugin.git
